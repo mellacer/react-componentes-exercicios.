@@ -1,0 +1,12 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Georgia', serif;
+  background: linear-gradient(135deg, #2f3e2c, #1b2a1a);
+  color: #f5f1e3;
+  min-height: 100vh;
+}

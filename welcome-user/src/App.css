@@ -1,0 +1,58 @@
+.container {
+  background: #ffffffcc;
+  backdrop-filter: blur(12px);
+  padding: 35px;
+  border-radius: 25px;
+  text-align: center;
+  width: 320px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* Título */
+h1 {
+  color: #7b5cff;
+  margin-bottom: 20px;
+}
+
+/* Input */
+input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 15px;
+  border: 2px solid #cdb4ff;
+  outline: none;
+  margin-bottom: 15px;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+/* Foco com glow roxo */
+input:focus {
+  border-color: #7b5cff;
+  box-shadow: 0 0 10px #b8a1ff;
+}
+
+/* Texto */
+p {
+  font-size: 16px;
+  color: #333;
+  margin-top: 10px;
+  animation: fadeIn 0.4s ease;
+}
+
+/* Destaque no nome */
+p strong {
+  color: #7b5cff;
+}
+
+/* Animação suave */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

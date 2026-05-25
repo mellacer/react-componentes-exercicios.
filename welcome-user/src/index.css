@@ -1,0 +1,16 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Fundo degradê azul + roxo */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #cdb4ff, #a2d2ff);
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

@@ -1,0 +1,58 @@
+.container {
+  background: #ffffffcc;
+  backdrop-filter: blur(10px);
+  padding: 30px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  width: 300px;
+}
+
+h1 {
+  color: #ff6f91;
+  margin-bottom: 15px;
+}
+
+p {
+  font-size: 20px;
+  margin-bottom: 20px;
+  color: #444;
+}
+
+.btns {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+button {
+  border: none;
+  padding: 10px 15px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.2s ease;
+}
+
+button:nth-child(1) {
+  background: #ff8fab;
+  color: white;
+}
+
+button:nth-child(2) {
+  background: #ffd6a5;
+}
+
+button:nth-child(3) {
+  background: #a0c4ff;
+  color: white;
+}
+
+button:hover {
+  transform: scale(1.1);
+  opacity: 0.9;
+}
+
+button:active {
+  transform: scale(0.95);
+}
